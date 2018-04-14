@@ -1,4 +1,11 @@
-FileUpload...
+A simple file upload web app with cool features like drag and drop. Also with steps to host as a linux service.
+Features:
+
+- Multi file upload.
+- Files are uploaded in background using AJAX.
+- Upload progress.
+- Drag & drop support.
+- Paste from clipboard support (not working when pasting from `Windows File Explorer`, not sure why).
 
 ## Configuration
 Section Upload:
