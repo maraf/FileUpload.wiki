@@ -2,7 +2,7 @@ A simple file upload web app with cool features like drag and drop. Also with st
 Features:
 
 - Multi file upload.
-- Files are uploaded in background using AJAX.
+- Async upload using AJAX.
 - Upload progress.
 - Drag & drop support.
 - Paste from clipboard support (not working when pasting from `Windows File Explorer`, not sure why).
