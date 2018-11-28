@@ -14,6 +14,9 @@ Section Upload:
 - `SupportedExtensions` - Array of supported file extension (including '.').
 - `StoragePath` - Server path where upload files should be stored.
 - `IsOverrideEnabled` - Boolean switch if overriding existing files is enabled.
+- `IsDownloadEnabled` - Boolean switch if download of existing files is enabled.
+- `IsBrowserEnabled` - Boolean switch if file listing is enabled.
+- `IsDeleteEnabled` - Boolean switch if deleting existing file is enabled.
 
 Example:
 
