@@ -13,6 +13,7 @@ Section Upload:
 - `MaxLength` - Maximum size of upload file in bytes.
 - `SupportedExtensions` - Array of supported file extension (including '.').
 - `StoragePath` - Server path where upload files should be stored.
+- `MaxStorageLength` - Max storage folder size.
 - `IsOverrideEnabled` - Boolean switch if overriding existing files is enabled.
 - `IsDownloadEnabled` - Boolean switch if download of existing files is enabled.
 - `IsBrowserEnabled` - Boolean switch if file listing is enabled.
