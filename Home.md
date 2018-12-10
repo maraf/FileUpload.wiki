@@ -10,6 +10,11 @@ Features:
 ## Configuration
 Section Upload:
 
+- `Default` - A default profile. Can be null, only named profiles are then used.
+- `Profiles` - As an extension to default profile, you can define any number of additional files. These are defined as key-value pairs where key is used as an URL slug; and value is "profile" configuration.
+
+Section Profile:
+
 - `MaxLength` - Maximum size of upload file in bytes.
 - `SupportedExtensions` - Array of supported file extension (including '.').
 - `StoragePath` - Server path where upload files should be stored.
@@ -26,12 +31,34 @@ Example:
     //...
 
     "Upload": {
-        "MaxLength": 500000,
-        "SupportedExtensions": [ ".png", ".jpg", ".gif" ],
-        "StoragePath": "C:/Temp/Upload",
-        "IsOverrideEnabled":  true
+        "Default": {
+            "MaxLength": 500000, // 500KB
+            "SupportedExtensions": [ ".png", ".zip", ".doc" ],
+            "StoragePath": "C:/Temp/Upload",
+            "IsOverrideEnabled":  true
+        },
+        "Profiles": {
+            "images": {
+                "MaxLength": 200000, // 200KB
+                "SupportedExtensions": [ ".png", ".jpg", ".gif" ],
+                "StoragePath": "C:/Temp/Upload/Images",
+                "MaxStorageLength": 2000000 // 2MB
+            },
+            "sources": {
+                "MaxLength": 100000, // 100KB
+                "SupportedExtensions": [ ".cs", ".aspx", ".ascx" ],
+                "StoragePath": "C:/Temp/Upload/Sources",
+                "IsBrowserEnabled": true
+            }
+        }
     }
 
     //...
 }
 ```
+
+URLs:
+
+- `~/` - Default profile.
+- `~/images` - 'Images' profile;
+- `~/sources` - 'Sources' profile;
