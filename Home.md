@@ -27,7 +27,15 @@ Section Profile:
 - `Roles` - An array of string containing roles allowed to manipulate with the profile.
 - `BackupTemplate` - A file rename template used to backup file before overriding with a new one. See [#17](https://github.com/maraf/FileUpload/issues/17).
 
-Authentication:
+Section Authentication:
+
+- `Accounts` - An array of section Account.
+
+Section Account:
+
+- `username` - An username.
+- `password` - An Sha256 hash computed as `{username}.{password}`.
+- `roles` - An array of roles assigned to the account.
 ...
 
 Example:
