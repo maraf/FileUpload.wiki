@@ -15,14 +15,20 @@ Section Upload:
 
 Section Profile:
 
-- `MaxLength` - Maximum size of upload file in bytes.
-- `SupportedExtensions` - Array of supported file extension (including '.').
-- `StoragePath` - Server path where upload files should be stored.
-- `MaxStorageLength` - Max storage folder size.
-- `IsOverrideEnabled` - Boolean switch if overriding existing files is enabled.
-- `IsDownloadEnabled` - Boolean switch if download of existing files is enabled.
-- `IsBrowserEnabled` - Boolean switch if file listing is enabled.
-- `IsDeleteEnabled` - Boolean switch if deleting existing file is enabled.
+- `MaxLength` - A maximum size of upload file in bytes.
+- `SupportedExtensions` - An array of supported file extension (including '.').
+- `StoragePath` - A server path where upload files should be stored.
+- `MaxStorageLength` - A max storage folder size.
+- `IsOverrideEnabled` - A boolean switch if overriding existing files is enabled.
+- `IsDownloadEnabled` - A boolean switch if download of existing files is enabled.
+- `IsBrowserEnabled` - A boolean switch if file listing is enabled.
+- `IsDeleteEnabled` - A boolean switch if deleting existing file is enabled.
+- `IsListed` - A boolean switch if profile should be listed in user menu.
+- `Roles` - An array of string containing roles allowed to manipulate with the profile.
+- `BackupTemplate` - A file rename template used to backup file before overriding with a new one. See [#17](https://github.com/maraf/FileUpload/issues/17).
+
+Authentication:
+...
 
 Example:
 
