@@ -26,6 +26,7 @@ Section Profile:
 - `IsListed` - A boolean switch if profile should be listed in user menu.
 - `Roles` - An array of string containing roles allowed to manipulate with the profile.
 - `BackupTemplate` - A file rename template used to backup file before overriding with a new one. See [#17](https://github.com/maraf/FileUpload/issues/17).
+- `DateTimeFormat` - A file modification date time format. See [#31](https://github.com/maraf/FileUpload/issues/31).
 
 Section Authentication:
 
