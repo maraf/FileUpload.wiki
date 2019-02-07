@@ -1,5 +1,3 @@
-# Docker
-
 In [#35](https://github.com/maraf/FileUpload/issues/35) we have added support for building and distributing the application as docker image.
 
 To build the docker image, first you need to build the application.
